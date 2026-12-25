@@ -1,7 +1,13 @@
 {
     "name": "@pusula/module.core-vite-config",
     "license": "MIT",
-    "version": "1.2.2",
+    "author": "Pusula",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/PusulaDev/module.core.git",
+        "directory": "packages/vite-config"
+    },
+    "version": "1.2.3",
     "source": "./src/index.ts",
     "main": "./dist/index.cjs",
     "type": "module",
@@ -10,7 +16,8 @@
         "import": "./dist/index.js"
     },
     "files": [
-        "dist/"
+        "dist/",
+        "THIRD-PARTY-NOTICES.md"
     ],
     "types": "./dist/index.d.ts",
     "scripts": {
